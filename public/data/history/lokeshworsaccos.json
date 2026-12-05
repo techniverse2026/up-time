@@ -4,12 +4,6 @@
   "url": "https://lokeshworsaccos.com.np",
   "checks": [
     {
-      "t": "2026-11-27T23:28:46.233Z",
-      "ok": true,
-      "status": 200,
-      "ms": 1061
-    },
-    {
       "t": "2026-11-28T04:51:16.359Z",
       "ok": true,
       "status": 200,
@@ -98,15 +92,15 @@
       "ok": true,
       "status": 200,
       "ms": 1141
+    },
+    {
+      "t": "2026-12-05T03:52:00.926Z",
+      "ok": true,
+      "status": 200,
+      "ms": 2160
     }
   ],
   "daily": [
-    {
-      "date": "2026-09-05",
-      "up": 9,
-      "total": 9,
-      "avgMs": 1255.67
-    },
     {
       "date": "2026-09-06",
       "up": 8,
@@ -646,6 +640,12 @@
       "up": 3,
       "total": 3,
       "avgMs": 1228.67
+    },
+    {
+      "date": "2026-12-05",
+      "up": 1,
+      "total": 1,
+      "avgMs": 2160
     }
   ],
   "incidents": [
