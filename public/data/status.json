@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:53:01.145Z",
+  "generatedAt": "2026-12-06T01:56:02.644Z",
   "sites": [
     {
       "id": "lokeshworsaccos",
@@ -7,12 +7,12 @@
       "url": "https://lokeshworsaccos.com.np",
       "status": "up",
       "httpStatus": 200,
-      "responseTime": 1263,
-      "lastChecked": "2026-12-05T20:53:01.145Z",
+      "responseTime": 1162,
+      "lastChecked": "2026-12-06T01:56:02.644Z",
       "uptime": {
         "24h": 100,
         "7d": 100,
-        "30d": 98.04
+        "30d": 97.98
       },
       "lastError": null,
       "ongoingIncidentSince": null
