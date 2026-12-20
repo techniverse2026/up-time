@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-20T17:57:47.962Z",
+  "generatedAt": "2026-12-20T20:58:40.109Z",
   "sites": [
     {
       "id": "lokeshworsaccos",
       "name": "Lokeshwor SACCOS",
       "url": "https://lokeshworsaccos.com.np",
-      "status": "down",
-      "httpStatus": 0,
-      "responseTime": 10001,
-      "lastChecked": "2026-12-20T17:57:47.962Z",
+      "status": "up",
+      "httpStatus": 200,
+      "responseTime": 1237,
+      "lastChecked": "2026-12-20T20:58:40.109Z",
       "uptime": {
         "24h": 66.67,
-        "7d": 88.46,
-        "30d": 95.35
+        "7d": 88.89,
+        "30d": 95.4
       },
-      "lastError": "Timeout after 10000ms",
-      "ongoingIncidentSince": "2026-12-20T17:57:47.962Z"
+      "lastError": null,
+      "ongoingIncidentSince": null
     }
   ]
 }
